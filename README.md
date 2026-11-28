@@ -28,13 +28,17 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [niieani](https://github.com/niieani) Starred [eersnington/rivet-claptrap](https://github.com/eersnington/rivet-claptrap)
   > Claptraps: background AI agents with Effect Cluster on Rivet Actors and Effect UI
 
+### [vitosans](https://github.com/vitosans)
+- 🌟 👤 [vitosans](https://github.com/vitosans) Starred [perfectgf/lora-dataset-studio](https://github.com/perfectgf/lora-dataset-studio)
+  > Free local LoRA training studio: build character, style and concept datasets from one photo or a big...
+
 
 <!-- nav -->
 [← 2026-11-27](archive/2026/11/27.md)
 <!-- /nav -->
 
 ---
-*Last updated at 2026-11-28 09:58:13 UTC*
+*Last updated at 2026-11-28 18:06:52 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/11) directory.*
 <!-- /archive-link -->
