@@ -37,6 +37,12 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Kid Icarus: Uprising on PC: a recompiled port with mouse aiming, built on Zakuro
 - 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [williamlavant7-dev/LM2-Recomp](https://github.com/williamlavant7-dev/LM2-Recomp)
   > A native PC port of Luigi's Mansion 2 HD, built from your own game files.
+- 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [gminustwo/mgs-snakes](https://github.com/gminustwo/mgs-snakes)
+  > Metal Gear Solid: The Twin Snakes (GameCube) as a native PC port, by static recompilation. Bring you...
+
+### [NetVar1337](https://github.com/NetVar1337)
+- 🍴 👤 [NetVar1337](https://github.com/NetVar1337) Forked [jonomango/hv](https://github.com/jonomango/hv) to [NetVar1337/hv](https://github.com/NetVar1337/hv)
+  > Lightweight Intel VT-x Hypervisor.
 
 ### [NextrixVFX](https://github.com/NextrixVFX)
 - 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [portable-lce/portable-lce](https://github.com/portable-lce/portable-lce)
@@ -51,8 +57,8 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > One Tool to Dump them all. One Tool to Support them all and Preserve them for everyone.
 
 ### [niieani](https://github.com/niieani)
-- 🌟 👤 [niieani](https://github.com/niieani) Starred [nullmoth/daisy](https://github.com/nullmoth/daisy)
-  > Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.
+- 🌟 👤 [niieani](https://github.com/niieani) Starred [jlcjak/neurband](https://github.com/jlcjak/neurband)
+  > Open, minimal sEMG wristband like the Meta Neural Band: 8-ch ADS1298 + nRF52832 BLE, dry gold electr...
 
 
 <!-- nav -->
@@ -60,7 +66,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-11-29 17:30:34 UTC*
+*Last updated at 2026-11-29 23:49:49 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/11) directory.*
 <!-- /archive-link -->
