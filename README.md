@@ -26,6 +26,18 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [dguillot-gh/spirit-tracks-recomp](https://github.com/dguillot-gh/spirit-tracks-recomp)
   > Native PC and Android port of Zelda: Spirit Tracks (DS) by static recompilation. No game data: build...
 
+### [Naville](https://github.com/Naville)
+- 🌟 👤 [Naville](https://github.com/Naville) Starred [Rhalekey/ProjectDivaRecomp](https://github.com/Rhalekey/ProjectDivaRecomp)
+  > Static recompilation of Hatsune Miku: Project DIVA (PSP) for PC. Bring your own copy of the game.
+
+### [NyaMisty](https://github.com/NyaMisty)
+- 🌟 👤 [NyaMisty](https://github.com/NyaMisty) Starred [ok-oldking/ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves)
+  > 鸣潮 后台自动战斗 自动刷声骸 一键日常  Automation for Wuthering Waves
+
+### [TrueTuring](https://github.com/TrueTuring)
+- 🍴 👤 [TrueTuring](https://github.com/TrueTuring) Forked [brunopulis/awesome-a11y](https://github.com/brunopulis/awesome-a11y) to [TrueTuring/awesome-a11y](https://github.com/TrueTuring/awesome-a11y)
+  > A curate list about A11Y
+
 ### [jevinskie](https://github.com/jevinskie)
 - 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [MatzeLoCal/NOLF1](https://github.com/MatzeLoCal/NOLF1)
   > "No one lives forever" for macOS
@@ -36,6 +48,8 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [niieani](https://github.com/niieani)
 - 🌟 👤 [niieani](https://github.com/niieani) Starred [margelo/nitro-ui](https://github.com/margelo/nitro-ui)
   > Build native iOS and Android apps with React and TypeScript.
+- 🌟 👤 [niieani](https://github.com/niieani) Starred [wevm/uphill](https://github.com/wevm/uphill)
+  > Continuous metrics and hill climbing
 
 
 <!-- nav -->
@@ -43,7 +57,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-04 07:06:02 UTC*
+*Last updated at 2026-12-04 16:43:34 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
