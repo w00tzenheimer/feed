@@ -8,20 +8,6 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
-### [CrackerCat](https://github.com/CrackerCat)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [marcosd4h/wesp-research](https://github.com/marcosd4h/wesp-research) to [CrackerCat/wesp-research](https://github.com/CrackerCat/wesp-research)
-  > Technical documentation, reverse engineering research, and tools for the Windows Endpoint Security P...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [moyunseclab/Gatyusha](https://github.com/moyunseclab/Gatyusha) to [CrackerCat/Gatyusha](https://github.com/CrackerCat/Gatyusha)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Doble-2/voynich-crypto-engine](https://github.com/Doble-2/voynich-crypto-engine) to [CrackerCat/voynich-crypto-engine](https://github.com/CrackerCat/voynich-crypto-engine)
-  > A deterministic steganographic engine based on binary entropy injection and natural dialect simulati...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [gatsby-sec/llm-sec-range](https://github.com/gatsby-sec/llm-sec-range) to [CrackerCat/llm-sec-range](https://github.com/CrackerCat/llm-sec-range)
-  > 🛡️ 大模型攻防渗透测试靶场 · 提示注入CTF / OWASP LLM Top10 / 脆弱Agent / 资料聚合。目标模型可切换：DeepSeek直连、OpenRouter中转站(国产+国外十余...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Bouteillepleine/OnePlus-SukiSu_NMS](https://github.com/Bouteillepleine/OnePlus-SukiSu_NMS) to [CrackerCat/OnePlus-SukiSu_NMS](https://github.com/CrackerCat/OnePlus-SukiSu_NMS)
-  > OnePlus kernel · SukiSU Nova 🫥 NoMount
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [CHNwangyu/tls-profile](https://github.com/CHNwangyu/tls-profile) to [CrackerCat/tls-profile](https://github.com/CrackerCat/tls-profile)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [maddiedreese/shard](https://github.com/maddiedreese/shard) to [CrackerCat/shard](https://github.com/CrackerCat/shard)
-  > Pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally ...
-
 ### [JaredTherriault](https://github.com/JaredTherriault)
 - 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [dguillot-gh/spirit-tracks-recomp](https://github.com/dguillot-gh/spirit-tracks-recomp)
   > Native PC and Android port of Zelda: Spirit Tracks (DS) by static recompilation. No game data: build...
@@ -29,6 +15,18 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [Rhalekey/ProjectDivaRecomp](https://github.com/Rhalekey/ProjectDivaRecomp)
   > Static recompilation of Hatsune Miku: Project DIVA (PSP) for PC. Bring your own copy of the game.
+
+### [NetVar1337](https://github.com/NetVar1337)
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [x86byte/Obfusk8](https://github.com/x86byte/Obfusk8)
+  > Obfusk8: lightweight Obfuscation library based on C++17 / Header Only for windows binaries
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [CR3Swapper/Awesome-Binary-Rewriting](https://github.com/CR3Swapper/Awesome-Binary-Rewriting)
+  > An awesome & curated list of binary rewriting papers
+
+### [NextrixVFX](https://github.com/NextrixVFX)
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
+  > Run macOS applications on your Windows desktop, with a background runtime and integrated app windows...
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [ekknod/acdrv](https://github.com/ekknod/acdrv)
+  > base for testing
 
 ### [NyaMisty](https://github.com/NyaMisty)
 - 🌟 👤 [NyaMisty](https://github.com/NyaMisty) Starred [ok-oldking/ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves)
@@ -45,11 +43,19 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [maskelihileci](https://github.com/maskelihileci)
 - 🌟 👤 [maskelihileci](https://github.com/maskelihileci) Starred [mojtabafalleh/anti_emulaion_unicorn](https://github.com/mojtabafalleh/anti_emulaion_unicorn)
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [huskydoge/Awesome-Loop-Models](https://github.com/huskydoge/Awesome-Loop-Models)
+  > A curated list of papers and selected technical blogs on Loop Models.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [kunobi-ninja/kache](https://github.com/kunobi-ninja/kache)
+  > Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more. No copies, no wasted disk
+
 ### [niieani](https://github.com/niieani)
 - 🌟 👤 [niieani](https://github.com/niieani) Starred [margelo/nitro-ui](https://github.com/margelo/nitro-ui)
   > Build native iOS and Android apps with React and TypeScript.
 - 🌟 👤 [niieani](https://github.com/niieani) Starred [wevm/uphill](https://github.com/wevm/uphill)
   > Continuous metrics and hill climbing
+- 🌟 👤 [niieani](https://github.com/niieani) Starred [nyacg/computer-made-of-pages](https://github.com/nyacg/computer-made-of-pages)
+  > A Linux computer in one Cloudflare Durable Object, its 4 GiB disk made of 64 KiB pages in R2. Fork i...
 
 
 <!-- nav -->
@@ -57,7 +63,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-04 16:43:34 UTC*
+*Last updated at 2026-12-04 23:40:54 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
