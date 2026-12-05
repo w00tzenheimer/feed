@@ -30,6 +30,12 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [braaap-stututu/PGR3-ReGPU-recomp](https://github.com/braaap-stututu/PGR3-ReGPU-recomp)
   > W.I.P. static recomp of Project Gotham Racing 3 using ReGPU and ReXenon, based off of the PGR4 and F...
 
+### [NetVar1337](https://github.com/NetVar1337)
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [one-eyed-queen/Hyper-Animus](https://github.com/one-eyed-queen/Hyper-Animus)
+  > Next Generation, Cutting Edge Hypervisor Based Debugging Framework.
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [tandasat/barevisor](https://github.com/tandasat/barevisor)
+  > A bare minimum hypervisor on AMD and Intel processors for learners.
+
 ### [NextrixVFX](https://github.com/NextrixVFX)
 - 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [OpenBladeProject/openblade-core](https://github.com/OpenBladeProject/openblade-core)
   > Control your Razer Blade without Razer Synapse.
@@ -39,6 +45,18 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [jevinskie](https://github.com/jevinskie)
 - 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [airplaneian/skywatch-ptz-app](https://github.com/airplaneian/skywatch-ptz-app)
   > macOS app for photographing aircraft with a network PTZ camera: ADS-B follow, optical tracking, AR o...
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Tsotchke-Corporation/GeoRefine](https://github.com/Tsotchke-Corporation/GeoRefine)
+  > GeoRefine lossless and mixed-precision model codec, C17/CUDA/HIP/Eshkol GLC-UNI1 decode runtime, com...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ibelick/skills](https://github.com/ibelick/skills)
+  > Making things with agents.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [stvemillertime/staticbench](https://github.com/stvemillertime/staticbench)
+  > Static malware analysis + detection workbench using YARA, FLOSS, Capa and your local coding agent.
+
+### [niieani](https://github.com/niieani)
+- 🌟 👤 [niieani](https://github.com/niieani) Starred [YSamed/yalqen](https://github.com/YSamed/yalqen)
+  > An open-source Chromium browser for developers and an alternative to Arc, Chrome, Dia, Brave, Firefo...
 
 ### [vitosans](https://github.com/vitosans)
 - 🍴 👤 [vitosans](https://github.com/vitosans) Forked [pythongosssss/ComfyUI-Custom-Scripts](https://github.com/pythongosssss/ComfyUI-Custom-Scripts) to [vitosans/ComfyUI-Custom-Scripts](https://github.com/vitosans/ComfyUI-Custom-Scripts)
@@ -50,7 +68,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-05 16:12:35 UTC*
+*Last updated at 2026-12-05 22:57:33 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
