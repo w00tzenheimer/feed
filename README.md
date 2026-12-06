@@ -37,6 +37,16 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🍴 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Forked [ouyangjiahong26/mathtype-rs](https://github.com/ouyangjiahong26/mathtype-rs) to [IuvenisSapiens/mathtype-rs](https://github.com/IuvenisSapiens/mathtype-rs)
   > 用 Rust 重建的公式编辑与互通能力，对标 MathType 的功能面与文档互通
 
+### [JaredTherriault](https://github.com/JaredTherriault)
+- 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [Zexyen/Hotel-Luigi](https://github.com/Zexyen/Hotel-Luigi)
+  > Unofficial static recompilation of Luigi's Mansion 3. Builds the game on your PC from your own legal...
+- 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [gminustwo/origamirecomp](https://github.com/gminustwo/origamirecomp)
+  > Paper Mario: The Origami King, statically recompiled to run natively on PC (bring your own game file...
+- 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [projectedan/CrisisLauncher](https://github.com/projectedan/CrisisLauncher)
+  > Unofficial PC ports of Time Crisis II, Time Crisis 3 and Crisis Zone (PS2), with one launcher for al...
+- 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [vfjoo888/Super3D](https://github.com/vfjoo888/Super3D)
+  > A static recompilation of Super Mario 3D World for the Nintendo Switch.
+
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [SohamTilekar/llvm-ir-studio](https://github.com/SohamTilekar/llvm-ir-studio)
   > LLVM IR Language Server with editor integration & visualizer. Lightweight, pure Rust, version-aware ...
@@ -44,6 +54,22 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [NetVar1337](https://github.com/NetVar1337)
 - 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI)
   > Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit an...
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [saileaxh/cpueaxh](https://github.com/saileaxh/cpueaxh)
+  > Lightweight, dependency-free x86-64 CPU emulation library with Unicorn-like guest mode and direct ho...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [inclusionAI/Ming-3.0-tts](https://github.com/inclusionAI/Ming-3.0-tts)
+  > Ming-3.0-tts is an open-source TTS model family with 0.5B dense and 7.9B-A1.3B MoE variants, support...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [scorbo2/TalkWithMe](https://github.com/scorbo2/TalkWithMe)
+  > Configurable AI chat with TTS/STT
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [Garfield1002/open_sleigh](https://github.com/Garfield1002/open_sleigh) to [mrexodia/open_sleigh](https://github.com/mrexodia/open_sleigh)
+  > Community-maintained SLEIGH processor specifications for Ghidra
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [tensorflow/tflite-micro](https://github.com/tensorflow/tflite-micro)
+  > Infrastructure to enable deployment of ML models to low-power resource-constrained embedded targets ...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [SorcererOfPickles/qwen4-loop-adapter-results](https://github.com/SorcererOfPickles/qwen4-loop-adapter-results)
+  > Negative results: adaptive loop depth on Qwen4-35B-A3B with 28GB VRAM (Chinese/English)
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [justrach/nanoattention](https://github.com/justrach/nanoattention) to [mrexodia/nanoattention](https://github.com/mrexodia/nanoattention)
+  > Native Zig and Metal inference for Flint with checked execution contracts
 
 ### [niieani](https://github.com/niieani)
 - 🌟 👤 [niieani](https://github.com/niieani) Starred [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards)
@@ -55,7 +81,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-06 13:01:08 UTC*
+*Last updated at 2026-12-06 21:39:57 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
