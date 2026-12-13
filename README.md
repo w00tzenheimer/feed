@@ -1,7 +1,7 @@
-# Daily GitHub Activity (2026-12-12)
+# Daily GitHub Activity (2026-12-13)
 
 <!-- nav -->
-[← 2026-12-11](archive/2026/12/11.md)
+[← 2026-12-12](archive/2026/12/12.md)
 <!-- /nav -->
 
 Today's public activity from users I follow (plus anyone listed in `custom_users.txt`), updated every 15 minutes.
@@ -9,77 +9,47 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ## Today's Activity
 
 ### [CrackerCat](https://github.com/CrackerCat)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [anshpay/simbox](https://github.com/anshpay/simbox) to [CrackerCat/simbox](https://github.com/CrackerCat/simbox)
-  > Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) to [CrackerCat/SkillSpector](https://github.com/CrackerCat/SkillSpector)
-  > Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, pr...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dinosn/CVE-2026-105519](https://github.com/dinosn/CVE-2026-105519) to [CrackerCat/CVE-2026-105519](https://github.com/CrackerCat/CVE-2026-105519)
-  > CVE-2026-105519 PoC: IIS protected-source disclosure and conditional machineKey-to-ViewState RCE. Au...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Feiman55/CVE-2026-98260-GhostKey](https://github.com/Feiman55/CVE-2026-98260-GhostKey) to [CrackerCat/Feiman55-CVE-2026-98260-GhostKey](https://github.com/CrackerCat/Feiman55-CVE-2026-98260-GhostKey)
-  > GhostKey - CVE-2026-98260 一键提权工具（Shizuku + NDK Native）
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [7ShIkI3/smbios-spoofer-rs](https://github.com/7ShIkI3/smbios-spoofer-rs) to [CrackerCat/smbios-spoofer-rs](https://github.com/CrackerCat/smbios-spoofer-rs)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Km851/amd-svm-hv](https://github.com/Km851/amd-svm-hv) to [CrackerCat/amd-svm-hv](https://github.com/CrackerCat/amd-svm-hv)
-  > Bare-metal AMD SVM hypervisor with stealth loader, EFI bootkit, and trace cleanup for Windows 11
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [0x90sh/hidden-in-plain-code](https://github.com/0x90sh/hidden-in-plain-code) to [CrackerCat/hidden-in-plain-code](https://github.com/CrackerCat/hidden-in-plain-code)
-  > Hidden in Plain Code (HIPC) defeats frontier AI (GPT-6.x Sol, Opus 5.5) by planting backdoors in cod...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [YOLOP0wn/iis2bleed-exploit](https://github.com/YOLOP0wn/iis2bleed-exploit) to [CrackerCat/iis2bleed-exploit](https://github.com/CrackerCat/iis2bleed-exploit)
-  > Exploit for CVE-2026-145705 aka iis2bleed
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) to [CrackerCat/hotd0g](https://github.com/CrackerCat/hotd0g)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [x86sim/x86sim](https://github.com/x86sim/x86sim) to [CrackerCat/x86sim](https://github.com/CrackerCat/x86sim)
+  > Run Apple's iOS Simulator on a regular Linux PC, no Mac required. Boots the real iOS 27 simulator by...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [rooootdev/blobswap](https://github.com/rooootdev/blobswap) to [CrackerCat/blobswap](https://github.com/CrackerCat/blobswap)
+  > iOS 17.0-27.3 sandbox escape!
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Arsylk/dexrs](https://github.com/Arsylk/dexrs) to [CrackerCat/dexrs](https://github.com/CrackerCat/dexrs)
+  > From-scratch Android DEX/APK disassembler, SSA program-analysis engine, and Java/Kotlin decompiler i...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [proofofbots/web-re-toolkit](https://github.com/proofofbots/web-re-toolkit) to [CrackerCat/web-re-toolkit](https://github.com/CrackerCat/web-re-toolkit)
+  > Headless Akamai & Kasada solver that runs without a browser, and the reversing toolkit it was built ...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [buggerlogger/arkose-solver](https://github.com/buggerlogger/arkose-solver) to [CrackerCat/arkose-solver](https://github.com/CrackerCat/arkose-solver)
+  > Arkose Labs / FunCaptcha solver for Go, Python and Node — produces sup=1 suppressed tokens. The site...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta) to [CrackerCat/Opusetta](https://github.com/CrackerCat/Opusetta)
+  > LSPosed (API 102) Device Region & Environment Guard Module for Android
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [tc4dy/CVE-2026-105519-PoC-Exploit](https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit) to [CrackerCat/CVE-2026-105519-PoC-Exploit](https://github.com/CrackerCat/CVE-2026-105519-PoC-Exploit)
+  > CVE-2026-105519 | IIS / ASP.NET Path Equivalence Access Control Bypass. Conditional ViewState RCE vi...
+
+### [IuvenisSapiens](https://github.com/IuvenisSapiens)
+- 🍴 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Forked [academa-labs/manimgx](https://github.com/academa-labs/manimgx) to [IuvenisSapiens/manimgx](https://github.com/IuvenisSapiens/manimgx)
+  > The animation engine for agents: blazingly fast math and 3D videos with Manim's Python API, on a Rus...
+- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [Allen-Lofy/GeoSketch](https://github.com/Allen-Lofy/GeoSketch)
+- 🍴 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Forked [Allen-Lofy/GeoSketch](https://github.com/Allen-Lofy/GeoSketch) to [IuvenisSapiens/GeoSketch](https://github.com/IuvenisSapiens/GeoSketch)
 
 ### [JaredTherriault](https://github.com/JaredTherriault)
-- 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [gminustwo/albs](https://github.com/gminustwo/albs)
-  > A Link Between Screens: A Link Between Worlds as a native single-screen PC port. Bring your own copy...
-- 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [zWalt01/Country-Box](https://github.com/zWalt01/Country-Box)
-- 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [slingblade1170/Hunter-Rebirth](https://github.com/slingblade1170/Hunter-Rebirth)
-  > Hunter: The Reckoning Rebirth for Windows x64. Build from your US Xbox disc image with local co-op, ...
+- 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [machinebreak/mk9-lauta](https://github.com/machinebreak/mk9-lauta)
+  > MK9 by Lauta: Mortal Kombat Komplete Edition nativo en PC, con online y rollback. Gratis. No incluye...
 
 ### [NetVar1337](https://github.com/NetVar1337)
-- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [FlR0X/Discord-Overlay-Hijack-External](https://github.com/FlR0X/Discord-Overlay-Hijack-External)
-  > hijacks the discord overlay and draws imgui inside of it while remaining flagless due to the discord...
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [one-eyed-queen/Hyper-Animus](https://github.com/one-eyed-queen/Hyper-Animus)
+  > Next Generation, Cutting Edge Hypervisor Based Debugging Framework.
 
-### [NextrixVFX](https://github.com/NextrixVFX)
-- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [aurora-silicon/Glass](https://github.com/aurora-silicon/Glass)
-  > Windows on Apple Silicon
-- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [CyberTacobell/faceit-physmem](https://github.com/CyberTacobell/faceit-physmem)
-  > Read arbitrary physical memory using FACEIT_AC.sys
-
-### [jevinskie](https://github.com/jevinskie)
-- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [Instagram/MonkeyType](https://github.com/Instagram/MonkeyType)
-  > A Python library that generates static type annotations by collecting runtime types
-- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [ambyshframber/cvf](https://github.com/ambyshframber/cvf)
-  > super-lightweight text preprocessing DSL
-
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge)
-  > Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock ...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [koute/ghidra-decompiler](https://github.com/koute/ghidra-decompiler)
-  > Pure Rust port of the Ghidra decompiler
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ivancabrera02/AdminToSystem-HTTP.sys](https://github.com/ivancabrera02/AdminToSystem-HTTP.sys)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ivancabrera02/tprtdll-Injection](https://github.com/ivancabrera02/tprtdll-Injection)
-
-### [niieani](https://github.com/niieani)
-- 🌟 👤 [niieani](https://github.com/niieani) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
-  > A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hos...
-
-### [scizzydo](https://github.com/scizzydo)
-- 🍴 👤 [scizzydo](https://github.com/scizzydo) Forked [payouri/simbot](https://github.com/payouri/simbot) to [scizzydo/simbot](https://github.com/scizzydo/simbot)
-  > Self-hosted World of Warcraft gear sim on SimulationCraft: Quick Sim and Top Gear, Raidbots-style, n...
-
-### [seifreed](https://github.com/seifreed)
-- 🌟 👤 [seifreed](https://github.com/seifreed) Starred [thalium/BinQL](https://github.com/thalium/BinQL)
-- 🌟 👤 [seifreed](https://github.com/seifreed) Starred [mrwadams/attackgen](https://github.com/mrwadams/attackgen)
-  > AttackGen is a cybersecurity incident response testing tool that leverages the power of large langua...
-
-### [stevemk14ebr](https://github.com/stevemk14ebr)
-- 🌟 👤 [stevemk14ebr](https://github.com/stevemk14ebr) Starred [matthax/SaVIt](https://github.com/matthax/SaVIt)
-  > SaVe It all! GTA save management without worry
+### [wanttobeno](https://github.com/wanttobeno)
+- 🌟 👤 [wanttobeno](https://github.com/wanttobeno) Starred [robbietilton/Compositor](https://github.com/robbietilton/Compositor)
+  > The Photoshop alternative for Mac
 
 
 <!-- nav -->
-[← 2026-12-11](archive/2026/12/11.md)
+[← 2026-12-12](archive/2026/12/12.md)
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-12 23:50:57 UTC*
+*Last updated at 2026-12-13 12:32:53 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
