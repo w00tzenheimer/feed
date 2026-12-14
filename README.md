@@ -1,55 +1,44 @@
-# Daily GitHub Activity (2026-12-13)
+# Daily GitHub Activity (2026-12-14)
 
 <!-- nav -->
-[← 2026-12-12](archive/2026/12/12.md)
+[← 2026-12-13](archive/2026/12/13.md)
 <!-- /nav -->
 
 Today's public activity from users I follow (plus anyone listed in `custom_users.txt`), updated every 15 minutes.
 
 ## Today's Activity
 
-### [CrackerCat](https://github.com/CrackerCat)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) to [CrackerCat/hotd0g](https://github.com/CrackerCat/hotd0g)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [x86sim/x86sim](https://github.com/x86sim/x86sim) to [CrackerCat/x86sim](https://github.com/CrackerCat/x86sim)
-  > Run Apple's iOS Simulator on a regular Linux PC, no Mac required. Boots the real iOS 27 simulator by...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [rooootdev/blobswap](https://github.com/rooootdev/blobswap) to [CrackerCat/blobswap](https://github.com/CrackerCat/blobswap)
-  > iOS 17.0-27.3 sandbox escape!
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Arsylk/dexrs](https://github.com/Arsylk/dexrs) to [CrackerCat/dexrs](https://github.com/CrackerCat/dexrs)
-  > From-scratch Android DEX/APK disassembler, SSA program-analysis engine, and Java/Kotlin decompiler i...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [proofofbots/web-re-toolkit](https://github.com/proofofbots/web-re-toolkit) to [CrackerCat/web-re-toolkit](https://github.com/CrackerCat/web-re-toolkit)
-  > Headless Akamai & Kasada solver that runs without a browser, and the reversing toolkit it was built ...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [buggerlogger/arkose-solver](https://github.com/buggerlogger/arkose-solver) to [CrackerCat/arkose-solver](https://github.com/CrackerCat/arkose-solver)
-  > Arkose Labs / FunCaptcha solver for Go, Python and Node — produces sup=1 suppressed tokens. The site...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta) to [CrackerCat/Opusetta](https://github.com/CrackerCat/Opusetta)
-  > LSPosed (API 102) Device Region & Environment Guard Module for Android
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [tc4dy/CVE-2026-105519-PoC-Exploit](https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit) to [CrackerCat/CVE-2026-105519-PoC-Exploit](https://github.com/CrackerCat/CVE-2026-105519-PoC-Exploit)
-  > CVE-2026-105519 | IIS / ASP.NET Path Equivalence Access Control Bypass. Conditional ViewState RCE vi...
-
 ### [IuvenisSapiens](https://github.com/IuvenisSapiens)
-- 🍴 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Forked [academa-labs/manimgx](https://github.com/academa-labs/manimgx) to [IuvenisSapiens/manimgx](https://github.com/IuvenisSapiens/manimgx)
-  > The animation engine for agents: blazingly fast math and 3D videos with Manim's Python API, on a Rus...
-- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [Allen-Lofy/GeoSketch](https://github.com/Allen-Lofy/GeoSketch)
-- 🍴 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Forked [Allen-Lofy/GeoSketch](https://github.com/Allen-Lofy/GeoSketch) to [IuvenisSapiens/GeoSketch](https://github.com/IuvenisSapiens/GeoSketch)
+- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [Skardyy/mcat](https://github.com/Skardyy/mcat)
+  > Terminal image, video, PDF, and Markdown viewer
+- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [lightpanda-io/browser](https://github.com/lightpanda-io/browser)
+  > Lightpanda: the headless browser designed for AI and automation
+- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks)
+  > Find secrets with Gitleaks 🔑
+- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [bugzmanov/bookokrat](https://github.com/bugzmanov/bookokrat)
+  > A terminal EPUB / PDF Book Reader (+djvu)
+- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [Genivia/ugrep](https://github.com/Genivia/ugrep)
+  > 🔍 ugrep 7.8 file pattern searcher -- a user-friendly, faster, more capable grep replacement. Include...
+- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [yisier/rustgrid](https://github.com/yisier/rustgrid)
+  > A lightweight, high-performance native database tool built in Rust.
+- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [openai/math](https://github.com/openai/math)
 
 ### [JaredTherriault](https://github.com/JaredTherriault)
-- 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [machinebreak/mk9-lauta](https://github.com/machinebreak/mk9-lauta)
-  > MK9 by Lauta: Mortal Kombat Komplete Edition nativo en PC, con online y rollback. Gratis. No incluye...
+- 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [Mcm190/FZFr](https://github.com/Mcm190/FZFr)
+  > Static recompilation of FAST Fusion for Windows and Linux. Requires your own legally dumped copy. Co...
 
 ### [NetVar1337](https://github.com/NetVar1337)
-- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [one-eyed-queen/Hyper-Animus](https://github.com/one-eyed-queen/Hyper-Animus)
-  > Next Generation, Cutting Edge Hypervisor Based Debugging Framework.
-
-### [wanttobeno](https://github.com/wanttobeno)
-- 🌟 👤 [wanttobeno](https://github.com/wanttobeno) Starred [robbietilton/Compositor](https://github.com/robbietilton/Compositor)
-  > The Photoshop alternative for Mac
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [markmini1234/ARTEX-Ultra](https://github.com/markmini1234/ARTEX-Ultra)
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [rokartur/rscode](https://github.com/rokartur/rscode)
+  > Visual Studio Code, rebuilt in Rust
 
 
 <!-- nav -->
-[← 2026-12-12](archive/2026/12/12.md)
+[← 2026-12-13](archive/2026/12/13.md)
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-13 12:32:53 UTC*
+*Last updated at 2026-12-14 04:13:57 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
