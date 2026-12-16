@@ -8,24 +8,23 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
-### [CrackerCat](https://github.com/CrackerCat)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [markmini1234/ARTEX-Ultra](https://github.com/markmini1234/ARTEX-Ultra) to [CrackerCat/ARTEX-Ultra](https://github.com/CrackerCat/ARTEX-Ultra)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dinosn/CVE-2026-141123](https://github.com/dinosn/CVE-2026-141123) to [CrackerCat/CVE-2026-141123](https://github.com/CrackerCat/CVE-2026-141123)
-  > PoC for CVE-2026-141123: NetScaler Console/Agent event-command injection
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [openai/codex-security](https://github.com/openai/codex-security) to [CrackerCat/codex-security](https://github.com/CrackerCat/codex-security)
-  > OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerab...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) to [CrackerCat/Decepticon](https://github.com/CrackerCat/Decepticon)
-  > Autonomous Hacking Agent for Red Team
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI](https://github.com/YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI) to [CrackerCat/NemesIIS-CVE-2026-142748-exploit-GUI](https://github.com/CrackerCat/NemesIIS-CVE-2026-142748-exploit-GUI)
-  > CVE-2026-142748 图形化利用工具 · Windows IIS + ASP.NET Framework 编译期注入 / GUI exploitation tool for CVE-2026...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [S12cybersecurity/FakeWindowsUpdateInjector](https://github.com/S12cybersecurity/FakeWindowsUpdateInjector) to [CrackerCat/FakeWindowsUpdateInjector](https://github.com/CrackerCat/FakeWindowsUpdateInjector)
-  > DLL to inject an attacker controlled Windows Update, requires System32 proxy DLL targeting MusUpdate...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [teabound/rophi](https://github.com/teabound/rophi) to [CrackerCat/rophi](https://github.com/CrackerCat/rophi)
-  > Injecting code by recompiling shellcode into a ROP chain.
-
 ### [JaredTherriault](https://github.com/JaredTherriault)
 - 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [BlashtedPC/Uno-2006-Xbox-360-Recompilation](https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation)
   > Originally developed by Carbonated Games, the Xbox Live Arcade classic UNO (2006) returns as a nativ...
+
+### [NextrixVFX](https://github.com/NextrixVFX)
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [focus-creative-games/obfuz](https://github.com/focus-creative-games/obfuz)
+  > Obfuz：功能强大的开源 Unity 代码混淆插件。深度集成 Unity 工作流，配置简单，支持 HybridCLR、xLua 等热更新方案。A powerful open-source code ...
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [samware-free/cr3driver](https://github.com/samware-free/cr3driver)
+  > cr3 shuffle driver
+
+### [jevinskie](https://github.com/jevinskie)
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [huawei-csl/spire-hdl](https://github.com/huawei-csl/spire-hdl)
+  > Spire is a Python embedded domain-specific language (DSL) for RTL generation. Its built-in optimizat...
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [huawei-csl/optilean](https://github.com/huawei-csl/optilean)
+  > OptiLean: Trusted and Scalable Agentic Hardware Optimization under Formal Specifications
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [PTO-ISA/pyCircuit](https://github.com/PTO-ISA/pyCircuit)
+  > Python-first hardware construction toolkit with MLIR compilation, C++ simulation, and Verilog genera...
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [ashhart/TensorFold](https://github.com/ashhart/TensorFold) to [hademarus/TensorFold](https://github.com/hademarus/TensorFold)
@@ -36,6 +35,8 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Qwen4-35B-A3B NVFP4 + DFlash2 on one DGX Spark (GB10): 259 tok/s single, 685 tok/s at 4 (sparkDash)....
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Edge0-AI/Edge0](https://github.com/Edge0-AI/Edge0)
   > Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights,...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shinh/elvm](https://github.com/shinh/elvm)
+  > EsoLangVM Compiler Infrastructure
 
 
 <!-- nav -->
@@ -43,7 +44,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-16 07:55:00 UTC*
+*Last updated at 2026-12-16 18:44:36 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
