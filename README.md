@@ -59,10 +59,14 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [maskelihileci](https://github.com/maskelihileci)
 - 🌟 👤 [maskelihileci](https://github.com/maskelihileci) Starred [4l3x777/dse_pg_bypass](https://github.com/4l3x777/dse_pg_bypass)
   > DSE & PG bypass via BYOVD attack
+- 🌟 👤 [maskelihileci](https://github.com/maskelihileci) Starred [Componentopierce/redec](https://github.com/Componentopierce/redec)
+  > Fast multithreaded x86/x64 decompiler in Rust. Headless CLI and MCP server for Claude, a quick helpe...
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [zaehuncho/Lethe](https://github.com/zaehuncho/Lethe)
   > Build-time protection for x64 Windows PE files: a packer with a native no-CRT stub, a custom VM with...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [NotSoSeriouss/BetterCompaction](https://github.com/NotSoSeriouss/BetterCompaction)
+  > Better and faster compaction for PI Agent.
 
 ### [wangyu-](https://github.com/wangyu-)
 - 🌟 👤 [wangyu-](https://github.com/wangyu-) Starred [yao90s/NC2000](https://github.com/yao90s/NC2000)
@@ -74,7 +78,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-17 19:36:14 UTC*
+*Last updated at 2026-12-17 23:26:29 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
