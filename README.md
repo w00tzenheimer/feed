@@ -43,6 +43,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🍴 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Forked [dlsandy/Transub-Player](https://github.com/dlsandy/Transub-Player) to [IuvenisSapiens/Transub-Player](https://github.com/IuvenisSapiens/Transub-Player)
   > Open a video. Subtitles follow. Windows player with live dual-language subtitles.
 
+### [Likon69](https://github.com/Likon69)
+- 🌟 👤 [Likon69](https://github.com/Likon69) Starred [Niko1221/Strata](https://github.com/Niko1221/Strata)
+  > Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inferenc...
+
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)
@@ -70,7 +74,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-17 14:09:15 UTC*
+*Last updated at 2026-12-17 19:36:14 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
