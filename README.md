@@ -26,6 +26,12 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [thinkst/artex-killa](https://github.com/thinkst/artex-killa) to [CrackerCat/artex-killa](https://github.com/CrackerCat/artex-killa)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [SoyBeanMilkx/memcrc](https://github.com/SoyBeanMilkx/memcrc) to [CrackerCat/memcrc](https://github.com/CrackerCat/memcrc)
   > A apatch kernel module that helps you hide device environment :)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [nomukii/Mitmora](https://github.com/nomukii/Mitmora) to [CrackerCat/Mitmora](https://github.com/CrackerCat/Mitmora)
+  > Cross-platform interactive HTTP(S), WebSocket & TCP debugging proxy in Rust — native desktop UI, CLI...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [xinvexo/telrio](https://github.com/xinvexo/telrio) to [CrackerCat/telrio](https://github.com/CrackerCat/telrio)
+  > Self-hosted VoWiFi/VoLTE voice, SMS & GSMA SGP.22 eSIM platform in Rust, with native iOS, Android, a...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ziuLhenrique/cybercity-ot-lab](https://github.com/ziuLhenrique/cybercity-ot-lab) to [CrackerCat/cybercity-ot-lab](https://github.com/CrackerCat/cybercity-ot-lab)
+  > Estudos praticos de automacao e seguranca OT/ICS em ambiente simulado (CyberCity Lab)
 
 ### [IuvenisSapiens](https://github.com/IuvenisSapiens)
 - 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [just4pepsi/RustPin](https://github.com/just4pepsi/RustPin)
@@ -42,9 +48,17 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)
   > Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
 
+### [NetVar1337](https://github.com/NetVar1337)
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [tandasat/barevisor](https://github.com/tandasat/barevisor)
+  > A bare minimum hypervisor on AMD and Intel processors for learners.
+
 ### [maskelihileci](https://github.com/maskelihileci)
 - 🌟 👤 [maskelihileci](https://github.com/maskelihileci) Starred [4l3x777/dse_pg_bypass](https://github.com/4l3x777/dse_pg_bypass)
   > DSE & PG bypass via BYOVD attack
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [zaehuncho/Lethe](https://github.com/zaehuncho/Lethe)
+  > Build-time protection for x64 Windows PE files: a packer with a native no-CRT stub, a custom VM with...
 
 ### [wangyu-](https://github.com/wangyu-)
 - 🌟 👤 [wangyu-](https://github.com/wangyu-) Starred [yao90s/NC2000](https://github.com/yao90s/NC2000)
@@ -56,7 +70,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-17 06:57:55 UTC*
+*Last updated at 2026-12-17 14:09:15 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
