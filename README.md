@@ -28,7 +28,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [frknkrc44/HMA-OSS](https://github.com/frknkrc44/HMA-OSS) to [CrackerCat/HMA-OSS](https://github.com/CrackerCat/HMA-OSS)
   > A Zygisk module to hide your app list, settings, package installers and some more. It is a fork of H...
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [HoneyWhiteCloud/DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android) to [CrackerCat/DirtyWrap-Android](https://github.com/CrackerCat/DirtyWrap-Android)
-  > DirtyWrap (CVE-2026-145930) on Android, support android 12-5.10 to 17-6.18
+  > DirtyWrap (CVE-2026-145930) on Android
 
 ### [Lynnette177](https://github.com/Lynnette177)
 - 🍴 👤 [Lynnette177](https://github.com/Lynnette177) Forked [hanliang33-cyber/Tesla-CMD](https://github.com/hanliang33-cyber/Tesla-CMD) to [Lynnette177/Tesla-CMD](https://github.com/Lynnette177/Tesla-CMD)
@@ -37,10 +37,8 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Tesla firmware audit and fixed-marker USB command-path research notes.
 
 ### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [JakeATX/freeweights](https://github.com/JakeATX/freeweights)
-  > Zero-retraining runtime refusal-direction projection (--decensor) for llama.cpp and llamAmpere
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [JakeATX/llamAmpere](https://github.com/JakeATX/llamAmpere)
-  > llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
+  > The #1 Open Source Pentest Harness
 
 ### [niieani](https://github.com/niieani)
 - 🌟 👤 [niieani](https://github.com/niieani) Starred [kareem-g/swooplet](https://github.com/kareem-g/swooplet)
@@ -52,7 +50,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-18 11:00:02 UTC*
+*Last updated at 2026-12-18 16:43:01 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
