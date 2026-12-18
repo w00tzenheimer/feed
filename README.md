@@ -36,13 +36,23 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [Lynnette177](https://github.com/Lynnette177) Starred [hanliang33-cyber/Tesla-CMD](https://github.com/hanliang33-cyber/Tesla-CMD)
   > Tesla firmware audit and fixed-marker USB command-path research notes.
 
+### [NetVar1337](https://github.com/NetVar1337)
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
+### [ggoodman](https://github.com/ggoodman)
+- 🌟 👤 [ggoodman](https://github.com/ggoodman) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
   > The #1 Open Source Pentest Harness
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Summer110622/Engramer](https://github.com/Summer110622/Engramer)
 
 ### [niieani](https://github.com/niieani)
 - 🌟 👤 [niieani](https://github.com/niieani) Starred [kareem-g/swooplet](https://github.com/kareem-g/swooplet)
   > Say it and your computer does it. A small AI model that sees, hears, clicks, types and draws, on you...
+
+### [quippy-dev](https://github.com/quippy-dev)
+- 🌟 👤 [quippy-dev](https://github.com/quippy-dev) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
 
 <!-- nav -->
@@ -50,7 +60,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-18 16:43:01 UTC*
+*Last updated at 2026-12-18 20:59:09 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
