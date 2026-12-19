@@ -28,6 +28,9 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [leos733/CVE-2026-113929](https://github.com/leos733/CVE-2026-113929) to [CrackerCat/CVE-2026-113929](https://github.com/CrackerCat/CVE-2026-113929)
   > CVE-2026-113929: macOS syslogd root LPE via UID spoofing — analysis, PoC & first-hand reproduction o...
 
+### [IIIImmmyyy](https://github.com/IIIImmmyyy)
+- 🌟 👤 [IIIImmmyyy](https://github.com/IIIImmmyyy) Starred [YILING0013/quad-retopology](https://github.com/YILING0013/quad-retopology)
+
 ### [JaredTherriault](https://github.com/JaredTherriault)
 - 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [ElGuslml/GHWoR-Ultimate-Edition](https://github.com/ElGuslml/GHWoR-Ultimate-Edition)
   > Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 2...
@@ -58,6 +61,14 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [joydo](https://github.com/joydo) Starred [SoyBeanMilkx/KernelTrace](https://github.com/SoyBeanMilkx/KernelTrace)
   > High-performance ARM64 instruction-level tracer for Android powered by KernelPatch.
 
+### [maskelihileci](https://github.com/maskelihileci)
+- 🌟 👤 [maskelihileci](https://github.com/maskelihileci) Starred [ekknod/smm](https://github.com/ekknod/smm)
+  > alternative smm driver for ryzen motherboards
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Blackfrost-AI/DeepSeek-v4.1-Flash-1214-Derisked-Benchmarks-BFAI](https://github.com/Blackfrost-AI/DeepSeek-v4.1-Flash-1214-Derisked-Benchmarks-BFAI)
+  > Verified UC Berkeley CyberGym Full 1,507 (Level 1) & UIUC CVE-Bench v2.2.0 (zero_day, offline) bench...
+
 ### [wanttobeno](https://github.com/wanttobeno)
 - 🌟 👤 [wanttobeno](https://github.com/wanttobeno) Starred [komorebiCarry/BaiduPCS-Rust](https://github.com/komorebiCarry/BaiduPCS-Rust)
   > 一个使用 Rust 和 Vue 3 构建的 百度网盘第三方客户端，提供多线程下载、多账号管理、自动备份与本地侧加密上传能力，并支持 Web 管理、访问密码与 TOTP 双因素认证。
@@ -76,7 +87,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-19 16:45:26 UTC*
+*Last updated at 2026-12-19 20:06:51 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
