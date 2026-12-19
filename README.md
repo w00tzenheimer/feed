@@ -52,6 +52,18 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [NextrixVFX](https://github.com/NextrixVFX)
 - 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [vmpprotect/FerriteDumper](https://github.com/vmpprotect/FerriteDumper)
   > NativeAOT SDK dump (client metadata + reflection maps)
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [cn0xroot/IFDA](https://github.com/cn0xroot/IFDA)
+  > IoT Firmware Deep Analysis: Automated reverse engineering and vulnerability discovery for IoT firmwa...
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [VollRagm/lpmapper](https://github.com/VollRagm/lpmapper)
+  > A mapper that maps shellcode into loaded large page drivers
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [commaai/openpilot](https://github.com/commaai/openpilot)
+  > openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system o...
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp)
+  > A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by...
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [jakogut/tinyvm](https://github.com/jakogut/tinyvm)
+  > TinyVM is a small, fast, lightweight virtual machine written in pure ANSI C.
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [plasma-umass/Mesh](https://github.com/plasma-umass/Mesh)
+  > A memory allocator that automatically reduces the memory footprint of C/C++ applications.
 
 ### [SamuelTulach](https://github.com/SamuelTulach)
 - 🌟 👤 [SamuelTulach](https://github.com/SamuelTulach) Starred [DavidBuchanan314/fortnite2shell](https://github.com/DavidBuchanan314/fortnite2shell)
@@ -64,10 +76,6 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [maskelihileci](https://github.com/maskelihileci)
 - 🌟 👤 [maskelihileci](https://github.com/maskelihileci) Starred [ekknod/smm](https://github.com/ekknod/smm)
   > alternative smm driver for ryzen motherboards
-
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Blackfrost-AI/DeepSeek-v4.1-Flash-1214-Derisked-Benchmarks-BFAI](https://github.com/Blackfrost-AI/DeepSeek-v4.1-Flash-1214-Derisked-Benchmarks-BFAI)
-  > Verified UC Berkeley CyberGym Full 1,507 (Level 1) & UIUC CVE-Bench v2.2.0 (zero_day, offline) bench...
 
 ### [wanttobeno](https://github.com/wanttobeno)
 - 🌟 👤 [wanttobeno](https://github.com/wanttobeno) Starred [komorebiCarry/BaiduPCS-Rust](https://github.com/komorebiCarry/BaiduPCS-Rust)
@@ -87,7 +95,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-19 20:06:51 UTC*
+*Last updated at 2026-12-19 23:46:43 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
