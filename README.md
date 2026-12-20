@@ -34,13 +34,17 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [vitosans](https://github.com/vitosans) Starred [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
   > A fast, native Microsoft Teams chat client.
 
+### [woldann](https://github.com/woldann)
+- 🌟 👤 [woldann](https://github.com/woldann) Starred [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)
+  > Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 C...
+
 
 <!-- nav -->
 [← 2026-12-19](archive/2026/12/19.md)
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-20 04:18:56 UTC*
+*Last updated at 2026-12-20 10:39:13 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
