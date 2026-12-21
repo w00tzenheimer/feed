@@ -35,7 +35,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > 一加13(PJZ110)解容：关机电压 3250→2800mV，电量计原生重算 SOC。KernelSU 模块，跨 ColorOS 15/16/17，支持越狱模式。
 
 ### [IuvenisSapiens](https://github.com/IuvenisSapiens)
-- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [anomalyco/darkline](https://github.com/anomalyco/darkline)
+- 🍴 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Forked [anomalyco/darkline](https://github.com/anomalyco/darkline) to [IuvenisSapiens/darkline](https://github.com/IuvenisSapiens/darkline)
   > Darkline: a free, native PDF reader and editor
 
 ### [NetVar1337](https://github.com/NetVar1337)
@@ -45,13 +45,27 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 - 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [meowdiocre/JohnSmith](https://github.com/meowdiocre/JohnSmith)
   > Windows x64 research hypervisor with Intel VT-x/EPT and AMD SVM/NPT backends.
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [Xyrem/HyperDeceit](https://github.com/Xyrem/HyperDeceit)
+  > HyperDeceit is the ultimate all-in-one library that emulates Hyper-V for Windows, giving you the abi...
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [0xDbgMan/DrvEye](https://github.com/0xDbgMan/DrvEye)
+  > Static analysis & exploitation-triage toolkit for Windows kernel drivers. Discover IOCTLs, Symbolic ...
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [HuhDept/WinRust](https://github.com/HuhDept/WinRust)
+  > Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. O...
 
 ### [hasherezade](https://github.com/hasherezade)
 - 🌟 👤 [hasherezade](https://github.com/hasherezade) Starred [hasherezade/pe-sieve](https://github.com/hasherezade/pe-sieve)
   > Scans a given process. Recognizes and dumps a variety of potentially malicious implants (replaced/in...
 
+### [jakehemmerle](https://github.com/jakehemmerle)
+- 🌟 👤 [jakehemmerle](https://github.com/jakehemmerle) Starred [Immortal-Protocols/VioletOS](https://github.com/Immortal-Protocols/VioletOS)
+  > A mobile OS built from the kernel up
+
 ### [jevinskie](https://github.com/jevinskie)
 - 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [LordixDemon/apple_watch_connector](https://github.com/LordixDemon/apple_watch_connector)
+
+### [maskelihileci](https://github.com/maskelihileci)
+- 🌟 👤 [maskelihileci](https://github.com/maskelihileci) Starred [NeverSight/NeverD](https://github.com/NeverSight/NeverD)
+  > The AI-friendly binary analysis & decompilation engine — 1:1 lift, built on LLVM [WIP]
 
 
 <!-- nav -->
@@ -59,7 +73,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-21 12:45:30 UTC*
+*Last updated at 2026-12-21 21:32:44 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
