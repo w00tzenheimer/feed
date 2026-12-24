@@ -29,17 +29,23 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [ggoodman](https://github.com/ggoodman) Starred [Cosmo/pectin](https://github.com/Cosmo/pectin)
   > Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerat...
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ehmo/imsg](https://github.com/ehmo/imsg)
-  > Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [DtcMan/fastload](https://github.com/DtcMan/fastload)
-  > Opens large x64 Windows programs in IDA much faster, ready to work with right away.
+### [jedisct1](https://github.com/jedisct1)
+- 🍴 👤 [jedisct1](https://github.com/jedisct1) Forked [dy/jz](https://github.com/dy/jz) to [jedisct1/jz](https://github.com/jedisct1/jz)
+  > JS to WASM compiler
+
+### [jevinskie](https://github.com/jevinskie)
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [scinfu/SwiftSoup](https://github.com/scinfu/SwiftSoup)
+  > SwiftSoup: Pure Swift HTML Parser, with best of DOM, CSS, and jquery (Supports Linux, iOS, Mac, tvOS...
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [lico-n/ZygiskFrida](https://github.com/lico-n/ZygiskFrida)
+  > Injects frida gadget using zygisk to bypass anti-tamper checks.
 
 ### [niieani](https://github.com/niieani)
 - 🌟 👤 [niieani](https://github.com/niieani) Starred [ehmo/imsg](https://github.com/ehmo/imsg)
   > Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS...
 - 🌟 👤 [niieani](https://github.com/niieani) Starred [BradleyFarquharson/cohere-metal](https://github.com/BradleyFarquharson/cohere-metal)
   > Cohere Transcribe 2.0 Nano on hand-written Metal kernels: about 400x real time on an M5 Pro, the sam...
+- 🌟 👤 [niieani](https://github.com/niieani) Starred [rytho-ai/audiorective](https://github.com/rytho-ai/audiorective)
+  > Web Audio Primitives
 
 
 <!-- nav -->
@@ -47,7 +53,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-24 15:31:15 UTC*
+*Last updated at 2026-12-24 21:09:33 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
