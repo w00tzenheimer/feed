@@ -41,6 +41,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [NetVar1337](https://github.com/NetVar1337)
 - 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
   > A stupidly fast language for building anything.
+- 🍴 👤 [NetVar1337](https://github.com/NetVar1337) Forked [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) to [NetVar1337/reverse-skill](https://github.com/NetVar1337/reverse-skill)
+  > Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powere...
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
+  > Bin2Bin obfuscator for C, C++, and Rust Windows PE x64/x86 software protection (EXE, DLL, SYS)
 
 ### [haofanwang](https://github.com/haofanwang)
 - 🌟 👤 [haofanwang](https://github.com/haofanwang) Starred [Enderfga/PixRenderer](https://github.com/Enderfga/PixRenderer)
@@ -65,6 +69,22 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > 680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [yandex-research/mmview](https://github.com/yandex-research/mmview)
   > Multiview ensemble for multimodal tabular data
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Supertech7/crucible](https://github.com/Supertech7/crucible)
+  > Crucible — a multi-architecture binary decompiler (RV32/RV64/x86-64/AArch64) that melts machine code...
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [sgl-project/sglang](https://github.com/sgl-project/sglang) to [hademarus/sglang](https://github.com/hademarus/sglang)
+  > SGLang is a high-performance serving framework for large language models and multimodal models.
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [vllm-project/vllm](https://github.com/vllm-project/vllm) to [hademarus/vllm](https://github.com/hademarus/vllm)
+  > A high-throughput and memory-efficient inference and serving engine for LLMs
+
+### [niieani](https://github.com/niieani)
+- 🌟 👤 [niieani](https://github.com/niieani) Starred [nicholaslocascio/glassvoice](https://github.com/nicholaslocascio/glassvoice)
+  > 3D anatomically accurate physical human vocal tract controlled by muscles & a 3.5M-param (3.5 MB) ne...
+- 🌟 👤 [niieani](https://github.com/niieani) Starred [itsivag/capdroid](https://github.com/itsivag/capdroid)
+  > A tiny Android phone that lives in your Mac. Unofficial, built around the Android CLI's apksim.
+
+### [vitosans](https://github.com/vitosans)
+- 🍴 👤 [vitosans](https://github.com/vitosans) Forked [hermes83/compiz-windows-effect](https://github.com/hermes83/compiz-windows-effect) to [vitosans/compiz-windows-effect](https://github.com/vitosans/compiz-windows-effect)
+  > Compiz wobbly windows effect for GNOME Shell
 
 
 <!-- nav -->
@@ -72,7 +92,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-25 17:31:04 UTC*
+*Last updated at 2026-12-25 22:37:10 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
