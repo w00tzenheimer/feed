@@ -38,6 +38,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [Mcm190/CrazyTaxi3Recomp](https://github.com/Mcm190/CrazyTaxi3Recomp)
   > Crazy Taxi 3: High Roller as a native PC port, by static recompilation
 
+### [NetVar1337](https://github.com/NetVar1337)
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
+  > A stupidly fast language for building anything.
+
 ### [haofanwang](https://github.com/haofanwang)
 - 🌟 👤 [haofanwang](https://github.com/haofanwang) Starred [Enderfga/PixRenderer](https://github.com/Enderfga/PixRenderer)
   > VAE-free streaming generative reference rendering
@@ -48,9 +52,19 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [touist/touist](https://github.com/touist/touist)
   > TouIST, the IDE & Language for Logic (backed by SAT, SMT and QBF solvers)
 
+### [joydo](https://github.com/joydo)
+- 🌟 👤 [joydo](https://github.com/joydo) Starred [yetone/alma](https://github.com/yetone/alma)
+  > AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Senooy/nxnative](https://github.com/Senooy/nxnative)
   > Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO re...
+- 🚀 👤 [mrexodia](https://github.com/mrexodia) Made [mrexodia/disposable-macos-runners](https://github.com/mrexodia/disposable-macos-runners) public
+  > [Slop] Disposable macOS VMs as GitHub Actions runners on a Mac, behind a SOCKS5 gateway
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [cihataykas/talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises)
+  > 680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [yandex-research/mmview](https://github.com/yandex-research/mmview)
+  > Multiview ensemble for multimodal tabular data
 
 
 <!-- nav -->
@@ -58,7 +72,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-25 10:00:50 UTC*
+*Last updated at 2026-12-25 17:31:04 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
