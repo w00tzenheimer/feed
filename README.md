@@ -8,6 +8,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
+### [BeneficialCode](https://github.com/BeneficialCode)
+- 🌟 👤 [BeneficialCode](https://github.com/BeneficialCode) Starred [WhiteNightShadow/hello_js_reverse_skill](https://github.com/WhiteNightShadow/hello_js_reverse_skill)
+  > 🔧 AI-powered JS逆向工程 Skill —— 覆盖加密还原、混淆分析、动态Cookie、WASM逆向、协议对抗等全链路场景，通过 Node.js 实现算法还原与模拟请求。适配 Claude...
+
 ### [Chaoses-Ib](https://github.com/Chaoses-Ib)
 - 🌟 👤 [Chaoses-Ib](https://github.com/Chaoses-Ib) Starred [duskmoon314/bgmtv-rs](https://github.com/duskmoon314/bgmtv-rs)
   > An API wrapper for bangumi.tv based on reqwest
@@ -51,10 +55,20 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. O...
 - 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [everettjf/PocketNT](https://github.com/everettjf/PocketNT)
   > A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation...
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [gmh5225/no-access-protection-x86](https://github.com/gmh5225/no-access-protection-x86)
+  > It encrypts the text section and set the protection to NO_ACCESS.
+
+### [dword64](https://github.com/dword64)
+- 🌟 👤 [dword64](https://github.com/dword64) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
 
 ### [ggoodman](https://github.com/ggoodman)
 - 🌟 👤 [ggoodman](https://github.com/ggoodman) Starred [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
   > A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender:...
+- 🌟 👤 [ggoodman](https://github.com/ggoodman) Starred [ejc3/fcvm](https://github.com/ejc3/fcvm)
+
+### [jedisct1](https://github.com/jedisct1)
+- 🌟 👤 [jedisct1](https://github.com/jedisct1) Starred [vercel-labs/quickjs-wasi](https://github.com/vercel-labs/quickjs-wasi)
+  > Snapshotable JavaScript runtime via WebAssembly. Runs QuickJS-NG compiled to WASM with the ability t...
 
 ### [joydo](https://github.com/joydo)
 - 🌟 👤 [joydo](https://github.com/joydo) Starred [muyang520/MuProbe-Agent](https://github.com/muyang520/MuProbe-Agent)
@@ -66,7 +80,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-26 09:34:17 UTC*
+*Last updated at 2026-12-26 16:05:55 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
