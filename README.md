@@ -43,6 +43,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [Bndrwe/bob](https://github.com/Bndrwe/bob)
   > A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.
 
+### [NetVar1337](https://github.com/NetVar1337)
+- 🌟 👤 [NetVar1337](https://github.com/NetVar1337) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
+  > Agent-first binary lifter and deobfuscation/devirtualization framework.
+
 ### [NextrixVFX](https://github.com/NextrixVFX)
 - 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder)
   > A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32
@@ -74,13 +78,21 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [joydo](https://github.com/joydo) Starred [muyang520/MuProbe-Agent](https://github.com/muyang520/MuProbe-Agent)
   > MuProbe Agent — AI-Native Mobile Reverse Engineering Workbench for macOS, Windows & Linux (60FPS iOS...
 
+### [maikel233](https://github.com/maikel233)
+- 🌟 👤 [maikel233](https://github.com/maikel233) Starred [mbillow/localthings](https://github.com/mbillow/localthings)
+  > Control your Samsung appliances from Home Assistant over your home network, with no cloud account.
+
+### [niieani](https://github.com/niieani)
+- 🌟 👤 [niieani](https://github.com/niieani) Starred [google/artemis](https://github.com/google/artemis)
+  > ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-en...
+
 
 <!-- nav -->
 [← 2026-12-25](archive/2026/12/25.md)
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-26 16:05:55 UTC*
+*Last updated at 2026-12-26 20:40:56 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
