@@ -8,6 +8,25 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
+### [Chaoses-Ib](https://github.com/Chaoses-Ib)
+- 🌟 👤 [Chaoses-Ib](https://github.com/Chaoses-Ib) Starred [duskmoon314/bgmtv-rs](https://github.com/duskmoon314/bgmtv-rs)
+  > An API wrapper for bangumi.tv based on reqwest
+
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [yetone/alma](https://github.com/yetone/alma) to [CrackerCat/alma](https://github.com/CrackerCat/alma)
+  > AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [zhaoboy9692/iosstore-cli-go](https://github.com/zhaoboy9692/iosstore-cli-go) to [CrackerCat/iosstore-cli-go](https://github.com/CrackerCat/iosstore-cli-go)
+  > Pure-Go, zero-CGO iOS App Store CLI and offline FairPlay IPA decryption toolkit
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [muyang520/MuProbe-Agent](https://github.com/muyang520/MuProbe-Agent) to [CrackerCat/MuProbe-Agent](https://github.com/CrackerCat/MuProbe-Agent)
+  > MuProbe Agent — AI-Native Mobile Reverse Engineering Workbench for macOS, Windows & Linux (60FPS iOS...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [3j27/sl0pra1n](https://github.com/3j27/sl0pra1n) to [CrackerCat/sl0pra1n](https://github.com/CrackerCat/sl0pra1n)
+  > iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (sty...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [hang666/JustTrustMePro](https://github.com/hang666/JustTrustMePro) to [CrackerCat/JustTrustMePro](https://github.com/CrackerCat/JustTrustMePro)
+  > An xposed module that disables SSL certificate checking for the purposes of auditing an app with cer...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [sionnx/CVE-2026-114015-openwrt-mitmcap](https://github.com/sionnx/CVE-2026-114015-openwrt-mitmcap) to [CrackerCat/CVE-2026-114015-openwrt-mitmcap](https://github.com/CrackerCat/CVE-2026-114015-openwrt-mitmcap)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [r0ysue/r0browser](https://github.com/r0ysue/r0browser) to [CrackerCat/r0browser](https://github.com/CrackerCat/r0browser)
+  > Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-le...
+
 ### [IuvenisSapiens](https://github.com/IuvenisSapiens)
 - 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [jiuwanzi-hui/Screenshot](https://github.com/jiuwanzi-hui/Screenshot)
   > SnapCut（简截）——轻巧但不将就的 Windows 和 macOS 截图工作台：框选截图、长截图、区域录屏、钉图取色、标注、OCR 与翻译一体化。支持保留右键菜单和悬浮提示，数据永久留在本机。
@@ -30,6 +49,8 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [dzxpert/Type2-AMD-HV](https://github.com/dzxpert/Type2-AMD-HV)
 - 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [HuhDept/WinRust](https://github.com/HuhDept/WinRust)
   > Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. O...
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [everettjf/PocketNT](https://github.com/everettjf/PocketNT)
+  > A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation...
 
 ### [ggoodman](https://github.com/ggoodman)
 - 🌟 👤 [ggoodman](https://github.com/ggoodman) Starred [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
@@ -45,7 +66,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-26 02:48:47 UTC*
+*Last updated at 2026-12-26 09:34:17 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
