@@ -36,6 +36,8 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [JaredTherriault](https://github.com/JaredTherriault)
 - 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [minty-hippo/amped3revamped](https://github.com/minty-hippo/amped3revamped)
   > This is a recompilation of Amped 3 that has made use of Claude to port the Xbox 360 code to modern p...
+- 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [andersfischernielsen/ssx3-decomp](https://github.com/andersfischernielsen/ssx3-decomp)
+  > A decompilation/port of SSX 3 in Rust.
 
 ### [NextrixVFX](https://github.com/NextrixVFX)
 - 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
@@ -62,10 +64,8 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > A simple wiki engine written in Perl. No database required.
 - 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [pf67j9nwfh-web/Classicus](https://github.com/pf67j9nwfh-web/Classicus)
   > Classicus is an extractor, patcher, and emulator that allows you to run Classic Environment on Mac O...
-
-### [vitosans](https://github.com/vitosans)
-- 🌟 👤 [vitosans](https://github.com/vitosans) Starred [vitosans/cerberus](https://github.com/vitosans/cerberus)
-  > Many agents. One guardian. One CLI for your AI coding accounts: Claude, Codex and agy.
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [ProximaV/ida-suite](https://github.com/ProximaV/ida-suite)
+  > Collection of IDA processors and plugins
 
 
 <!-- nav -->
@@ -73,7 +73,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-27 19:29:35 UTC*
+*Last updated at 2026-12-27 23:34:59 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
