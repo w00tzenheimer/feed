@@ -21,13 +21,17 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [AZGDO/flex](https://github.com/AZGDO/flex) to [CrackerCat/AZGDO-flex](https://github.com/CrackerCat/AZGDO-flex)
   > Razor-fast static x86-64 ELF64 & PE32+ decompiler written in Blood — benchmarks vs fast-decomp, IDA ...
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Ping-2o/lara-f2](https://github.com/Ping-2o/lara-f2) to [CrackerCat/lara-f2](https://github.com/CrackerCat/lara-f2)
-  > lara customization toolbox ported to the ANE F2 plane-ID kernel R/W exploit (iPhone17,5 / iOS 27.0 R...
+  > lara customization toolbox ported to the ANE kernel R/W exploit.
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [kyxiaxiang/360WFP_Exploit](https://github.com/kyxiaxiang/360WFP_Exploit) to [CrackerCat/360WFP_Exploit](https://github.com/CrackerCat/360WFP_Exploit)
   > BYOVD: Use 360 ​​WFP driver to block EDR/XDR network connection.
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [pydantic/monty](https://github.com/pydantic/monty) to [CrackerCat/monty](https://github.com/CrackerCat/monty)
   > A secure Python sandbox, written in Rust, for code written by AI.
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [gahingwoo/wddm-mali](https://github.com/gahingwoo/wddm-mali) to [CrackerCat/wddm-mali](https://github.com/CrackerCat/wddm-mali)
   > WDDM 2.0 display and render driver for Arm Mali GPUs in Rockchip SoCs (Mali-G610 in RK3588, Mali-G52...
+
+### [IuvenisSapiens](https://github.com/IuvenisSapiens)
+- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [LING-0001/RimNote](https://github.com/LING-0001/RimNote)
+  > RimNote (边签) — Screen-edge sticky notes with local offline OCR & floating cards for macOS and Window...
 
 ### [NextrixVFX](https://github.com/NextrixVFX)
 - 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
@@ -59,7 +63,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-27 06:56:06 UTC*
+*Last updated at 2026-12-27 14:19:15 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
