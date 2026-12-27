@@ -33,6 +33,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [LING-0001/RimNote](https://github.com/LING-0001/RimNote)
   > RimNote (边签) — Screen-edge sticky notes with local offline OCR & floating cards for macOS and Window...
 
+### [JaredTherriault](https://github.com/JaredTherriault)
+- 🌟 👤 [JaredTherriault](https://github.com/JaredTherriault) Starred [minty-hippo/amped3revamped](https://github.com/minty-hippo/amped3revamped)
+  > This is a recompilation of Amped 3 that has made use of Claude to port the Xbox 360 code to modern p...
+
 ### [NextrixVFX](https://github.com/NextrixVFX)
 - 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
   > Agent-first binary lifter and deobfuscation/devirtualization framework.
@@ -43,6 +47,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [nullmoth/nvidia-macos-driver](https://github.com/nullmoth/nvidia-macos-driver)
   > Metal driver for NVIDIA GeForce cards on macOS Sequoia
 
+### [goto-bus-stop](https://github.com/goto-bus-stop)
+- 🌟 👤 [goto-bus-stop](https://github.com/goto-bus-stop) Starred [Traewelling/traewelling](https://github.com/Traewelling/traewelling)
+  > Free check-in service to log your public transit journeys
+
 ### [jevinskie](https://github.com/jevinskie)
 - 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [limboemu/limbo](https://github.com/limboemu/limbo)
   > Limbo is a QEMU-based emulator for Android. It currently supports x86, ARM, PowerPC, and Sparc emula...
@@ -52,6 +60,8 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > A Catalyst & DBIx::Class powered Wiki. 
 - 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [kensanata/oddmuse](https://github.com/kensanata/oddmuse)
   > A simple wiki engine written in Perl. No database required.
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [pf67j9nwfh-web/Classicus](https://github.com/pf67j9nwfh-web/Classicus)
+  > Classicus is an extractor, patcher, and emulator that allows you to run Classic Environment on Mac O...
 
 ### [vitosans](https://github.com/vitosans)
 - 🌟 👤 [vitosans](https://github.com/vitosans) Starred [vitosans/cerberus](https://github.com/vitosans/cerberus)
@@ -63,7 +73,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-27 14:19:15 UTC*
+*Last updated at 2026-12-27 19:29:35 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
