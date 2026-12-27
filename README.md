@@ -8,23 +8,50 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
-### [IuvenisSapiens](https://github.com/IuvenisSapiens)
-- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [huaotem-bot/GeZi-downloader](https://github.com/huaotem-bot/GeZi-downloader)
-  > 鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。
-- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [HuhDept/WinRust](https://github.com/HuhDept/WinRust)
-  > Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. O...
-- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [ARahim3/DigUp](https://github.com/ARahim3/DigUp)
-  > Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. ...
-- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [ziyuanhuishequ/FollowLens](https://github.com/ziyuanhuishequ/FollowLens)
-  > 随鼠聚焦 FollowLens — 97 KiB 的 Windows 单文件聚焦与放大工具，按 Ctrl + Q 让聚焦圈跟随鼠标。
-- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft)
-  > SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and autom...
-- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [NORMAL-EX/LetRecovery](https://github.com/NORMAL-EX/LetRecovery)
-  > 一款免费开源的 Windows 系统重装工具
-- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [x554960766/wechat-mp-tools](https://github.com/x554960766/wechat-mp-tools)
-  > 微信公众号采集、视频号高清视频解析、抖音全能下载、小红书下载、快手、B站批量下载
-- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [pdone/FreeControl](https://github.com/pdone/FreeControl)
-  > 在PC上控制Android设备
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) to [CrackerCat/Terminus](https://github.com/CrackerCat/Terminus)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [eversinc33/Karyo](https://github.com/eversinc33/Karyo) to [CrackerCat/Karyo](https://github.com/CrackerCat/Karyo)
+  > Agent-first binary lifter and deobfuscation/devirtualization framework.
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [everettjf/PocketNT](https://github.com/everettjf/PocketNT) to [CrackerCat/PocketNT](https://github.com/CrackerCat/PocketNT)
+  > A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) to [CrackerCat/agent-wechat](https://github.com/CrackerCat/agent-wechat)
+  > Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) to [CrackerCat/Moltskin-Browser](https://github.com/CrackerCat/Moltskin-Browser)
+  > Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [AZGDO/flex](https://github.com/AZGDO/flex) to [CrackerCat/AZGDO-flex](https://github.com/CrackerCat/AZGDO-flex)
+  > Razor-fast static x86-64 ELF64 & PE32+ decompiler written in Blood — benchmarks vs fast-decomp, IDA ...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Ping-2o/lara-f2](https://github.com/Ping-2o/lara-f2) to [CrackerCat/lara-f2](https://github.com/CrackerCat/lara-f2)
+  > lara customization toolbox ported to the ANE F2 plane-ID kernel R/W exploit (iPhone17,5 / iOS 27.0 R...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [kyxiaxiang/360WFP_Exploit](https://github.com/kyxiaxiang/360WFP_Exploit) to [CrackerCat/360WFP_Exploit](https://github.com/CrackerCat/360WFP_Exploit)
+  > BYOVD: Use 360 ​​WFP driver to block EDR/XDR network connection.
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [pydantic/monty](https://github.com/pydantic/monty) to [CrackerCat/monty](https://github.com/CrackerCat/monty)
+  > A secure Python sandbox, written in Rust, for code written by AI.
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [gahingwoo/wddm-mali](https://github.com/gahingwoo/wddm-mali) to [CrackerCat/wddm-mali](https://github.com/CrackerCat/wddm-mali)
+  > WDDM 2.0 display and render driver for Arm Mali GPUs in Rockchip SoCs (Mali-G610 in RK3588, Mali-G52...
+
+### [NextrixVFX](https://github.com/NextrixVFX)
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
+  > Agent-first binary lifter and deobfuscation/devirtualization framework.
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [ioallocate/Everlasting-Protector](https://github.com/ioallocate/Everlasting-Protector)
+  > Everlasting is a binary2binary software protector specifically designed against ai.
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [ioallocate/twilight-lib](https://github.com/ioallocate/twilight-lib)
+  > Twilight speeds up and makes the process of creating bin2bin packers/obfuscators way easier.
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [nullmoth/nvidia-macos-driver](https://github.com/nullmoth/nvidia-macos-driver)
+  > Metal driver for NVIDIA GeForce cards on macOS Sequoia
+
+### [jevinskie](https://github.com/jevinskie)
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [limboemu/limbo](https://github.com/limboemu/limbo)
+  > Limbo is a QEMU-based emulator for Android. It currently supports x86, ARM, PowerPC, and Sparc emula...
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [melmothx/amusewiki](https://github.com/melmothx/amusewiki)
+  > Text::Amuse-based publishing platform
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [mojomojo/mojomojo](https://github.com/mojomojo/mojomojo)
+  > A Catalyst & DBIx::Class powered Wiki. 
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [kensanata/oddmuse](https://github.com/kensanata/oddmuse)
+  > A simple wiki engine written in Perl. No database required.
+
+### [vitosans](https://github.com/vitosans)
+- 🌟 👤 [vitosans](https://github.com/vitosans) Starred [vitosans/cerberus](https://github.com/vitosans/cerberus)
+  > Many agents. One guardian. One CLI for your AI coding accounts: Claude, Codex and agy.
 
 
 <!-- nav -->
@@ -32,7 +59,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-27 00:26:13 UTC*
+*Last updated at 2026-12-27 06:56:06 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
