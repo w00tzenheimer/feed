@@ -30,8 +30,28 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [acheong08/vllm-rce](https://github.com/acheong08/vllm-rce) to [CrackerCat/vllm-rce](https://github.com/CrackerCat/vllm-rce)
   > vLLM v0.35.0 RCE POC
 
+### [IuvenisSapiens](https://github.com/IuvenisSapiens)
+- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [DEEIX-AI/winc-plugins](https://github.com/DEEIX-AI/winc-plugins)
+  > Official declarative plugins for Winc, with run, build and test tools for popular languages and tool...
+- 🍴 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Forked [DEEIX-AI/winc-plugins](https://github.com/DEEIX-AI/winc-plugins) to [IuvenisSapiens/winc-plugins](https://github.com/IuvenisSapiens/winc-plugins)
+  > Official declarative plugins for Winc, with run, build and test tools for popular languages and tool...
+- 🍴 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Forked [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) to [IuvenisSapiens/Winc](https://github.com/IuvenisSapiens/Winc)
+  > winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of...
+
+### [MaxtorCoder](https://github.com/MaxtorCoder)
+- 🌟 👤 [MaxtorCoder](https://github.com/MaxtorCoder) Starred [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
+  > A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender:...
+
 ### [NextrixVFX](https://github.com/NextrixVFX)
 - 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [Pencea-Flavius/OldGenCraft](https://github.com/Pencea-Flavius/OldGenCraft)
+
+### [dword64](https://github.com/dword64)
+- 🌟 👤 [dword64](https://github.com/dword64) Starred [falconre/falcon](https://github.com/falconre/falcon)
+  > Binary Analysis Framework in Rust
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [MiaAI-Lab/NemoChonk-Engine](https://github.com/MiaAI-Lab/NemoChonk-Engine)
+  > Run NemoChonk Nano and Flash on your Sparks or RTX PRO 6000
 
 ### [wanttobeno](https://github.com/wanttobeno)
 - 🍴 👤 [wanttobeno](https://github.com/wanttobeno) Forked [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) to [wanttobeno/tailremote](https://github.com/wanttobeno/tailremote)
@@ -43,7 +63,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-28 05:30:55 UTC*
+*Last updated at 2026-12-28 15:56:23 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
