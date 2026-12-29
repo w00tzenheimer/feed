@@ -14,9 +14,24 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🍴 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Forked [rinspacehq/rinspace-web](https://github.com/rinspacehq/rinspace-web) to [IuvenisSapiens/rinspace-web](https://github.com/IuvenisSapiens/rinspace-web)
   > Rinspace web frontend — React, TypeScript, and Vite.
 
+### [Lynnette177](https://github.com/Lynnette177)
+- 🌟 👤 [Lynnette177](https://github.com/Lynnette177) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
+
+### [NextrixVFX](https://github.com/NextrixVFX)
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT)
+  > A free Windows-compatible Operating System
+
+### [ggoodman](https://github.com/ggoodman)
+- 🌟 👤 [ggoodman](https://github.com/ggoodman) Starred [phase-rs/phase](https://github.com/phase-rs/phase)
+  > A rules engine and game client — Rust + WASM + React
+
 ### [jevinskie](https://github.com/jevinskie)
 - 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
   > FTLC is a C and C++ compiler
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [Joonie86/PS3HEN](https://github.com/Joonie86/PS3HEN)
+  > Homebrew Enabler for PS3
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [baszoetekouw/pinfo](https://github.com/baszoetekouw/pinfo)
+  > Console-based info reader
 
 
 <!-- nav -->
@@ -24,7 +39,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-29 07:57:45 UTC*
+*Last updated at 2026-12-29 16:24:46 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
