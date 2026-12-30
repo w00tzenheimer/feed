@@ -16,6 +16,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🍴 👤 [Lynnette177](https://github.com/Lynnette177) Forked [SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh) to [Lynnette177/tesla-rootssh](https://github.com/Lynnette177/tesla-rootssh)
   > 特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道
 
+### [Naville](https://github.com/Naville)
+- 🌟 👤 [Naville](https://github.com/Naville) Starred [hm1687/DOAXVV_Server](https://github.com/hm1687/DOAXVV_Server)
+  > 本地搭建的测试项目，克隆后请于24小时内删除，由此造成的后果由你个人全权承担
+
 ### [NextrixVFX](https://github.com/NextrixVFX)
 - 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
   > A stupidly fast language for building anything.
@@ -34,7 +38,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [maskelihileci](https://github.com/maskelihileci) Starred [vportal/HEVD](https://github.com/vportal/HEVD)
   > HackSysExtremeVulnerableDriver exploits for latest Windows 10 version
 - 🌟 👤 [maskelihileci](https://github.com/maskelihileci) Starred [Wallsy19/scorpions-rebar](https://github.com/Wallsy19/scorpions-rebar)
-  > Resizable BAR for NVIDIA and AMD cards where the BIOS cannot, with nothing flashed: RTX 20 and GTX 1...
+  > Resizable BAR for NVIDIA and AMD cards where the BIOS cannot, with nothing flashed, now also without...
 
 ### [wanttobeno](https://github.com/wanttobeno)
 - 🌟 👤 [wanttobeno](https://github.com/wanttobeno) Starred [taisuii/reverse-engineering-cases](https://github.com/taisuii/reverse-engineering-cases)
@@ -46,7 +50,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-30 11:39:13 UTC*
+*Last updated at 2026-12-30 19:14:13 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
