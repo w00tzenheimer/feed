@@ -19,6 +19,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [NextrixVFX](https://github.com/NextrixVFX)
 - 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
   > A stupidly fast language for building anything.
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [ekknod/efi-monitor](https://github.com/ekknod/efi-monitor)
+  > just proof of concept. hooking MmCopyMemory PG safe.
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root)
+  > Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）
 
 ### [joydo](https://github.com/joydo)
 - 🌟 👤 [joydo](https://github.com/joydo) Starred [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr)
@@ -29,10 +33,12 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > RecastASM: PE to rebuildable MASM projects, Rust tooling and a maintained DDisasm fork
 - 🌟 👤 [maskelihileci](https://github.com/maskelihileci) Starred [vportal/HEVD](https://github.com/vportal/HEVD)
   > HackSysExtremeVulnerableDriver exploits for latest Windows 10 version
+- 🌟 👤 [maskelihileci](https://github.com/maskelihileci) Starred [Wallsy19/scorpions-rebar](https://github.com/Wallsy19/scorpions-rebar)
+  > Resizable BAR for NVIDIA and AMD cards where the BIOS cannot, with nothing flashed: RTX 20 and GTX 1...
 
-### [mrexodia](https://github.com/mrexodia)
-- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [MiaAI-Lab/NemoChonk-Engine](https://github.com/MiaAI-Lab/NemoChonk-Engine) to [hademarus/NemoChonk-Engine](https://github.com/hademarus/NemoChonk-Engine)
-  > Run NemoChonk Nano and Flash on your Sparks or RTX PRO 6000
+### [wanttobeno](https://github.com/wanttobeno)
+- 🌟 👤 [wanttobeno](https://github.com/wanttobeno) Starred [taisuii/reverse-engineering-cases](https://github.com/taisuii/reverse-engineering-cases)
+  > Reverse engineering case studies (Web / Android / iOS) · 逆向分析案例合集（文章、可复现代码与样本）
 
 
 <!-- nav -->
@@ -40,7 +46,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-30 03:19:21 UTC*
+*Last updated at 2026-12-30 11:39:13 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
