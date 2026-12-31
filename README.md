@@ -8,12 +8,6 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
-### [BeneficialCode](https://github.com/BeneficialCode)
-- 🌟 👤 [BeneficialCode](https://github.com/BeneficialCode) Starred [JimZhouZZY/DeepJunqi](https://github.com/JimZhouZZY/DeepJunqi)
-  > An AI for Junqi (Chinese Military Chess), inspired by Ataraxos and DeepNash, that plays at a human l...
-- 🍴 👤 [BeneficialCode](https://github.com/BeneficialCode) Forked [JimZhouZZY/DeepJunqi](https://github.com/JimZhouZZY/DeepJunqi) to [BeneficialCode/DeepJunqi](https://github.com/BeneficialCode/DeepJunqi)
-  > An AI for Junqi (Chinese Military Chess), inspired by Ataraxos and DeepNash, that plays at a human l...
-
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [3441293738/xhs-doc-V9.57.0](https://github.com/3441293738/xhs-doc-V9.57.0) to [CrackerCat/xhs-doc-V9.57.0](https://github.com/CrackerCat/xhs-doc-V9.57.0)
   > XHS Android 9.57.0 纯 Python 全栈协议算法实现、配套文档与可视化控制台
@@ -27,10 +21,6 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > CVE-2026-97935 + 99163 f171 (HONOR PTP-AN70, 6.6.118-gf171) enforcing=1 temporary root: tracefs hist...
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [wulu007/shumei-bypass](https://github.com/wulu007/shumei-bypass) to [CrackerCat/shumei-bypass](https://github.com/CrackerCat/shumei-bypass)
   > A Python library for reverse engineering and bypassing Shumei(数美) CAPTCHA
-
-### [EloiStree](https://github.com/EloiStree)
-- 🍴 👤 [EloiStree](https://github.com/EloiStree) Forked [mangdangroboticsclub/mini-pupper-4-addons](https://github.com/mangdangroboticsclub/mini-pupper-4-addons) to [EloiStree/2026_12_31_fork_mini_pupper_4_addons](https://github.com/EloiStree/2026_12_31_fork_mini_pupper_4_addons)
-  > Add-Ons for Mini Pupper 4
 
 ### [IuvenisSapiens](https://github.com/IuvenisSapiens)
 - 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [theblazehen/texfont](https://github.com/theblazehen/texfont)
@@ -46,9 +36,17 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [Lynnette177](https://github.com/Lynnette177) Starred [SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh)
   > 特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道
 
+### [NextrixVFX](https://github.com/NextrixVFX)
+- 🌟 👤 [NextrixVFX](https://github.com/NextrixVFX) Starred [zfi2/segfuck](https://github.com/zfi2/segfuck)
+  > decompilers hate this one simple trick
+
 ### [jevinskie](https://github.com/jevinskie)
 - 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [zacharesmer/pirda](https://github.com/zacharesmer/pirda)
   > An implementation of IrDA SIR on the Raspberry Pi Pico 
+
+### [joydo](https://github.com/joydo)
+- 🌟 👤 [joydo](https://github.com/joydo) Starred [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony)
+  > HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
 
 ### [ostrowr](https://github.com/ostrowr)
 - 🌟 👤 [ostrowr](https://github.com/ostrowr) Starred [constantterm/gln](https://github.com/constantterm/gln)
@@ -59,7 +57,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-31 07:48:05 UTC*
+*Last updated at 2026-12-31 16:07:08 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
