@@ -8,6 +8,9 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
+### [Chaoses-Ib](https://github.com/Chaoses-Ib)
+- 🌟 👤 [Chaoses-Ib](https://github.com/Chaoses-Ib) Starred [microsoft/TRELLIS.3](https://github.com/microsoft/TRELLIS.3)
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [3441293738/xhs-doc-V9.57.0](https://github.com/3441293738/xhs-doc-V9.57.0) to [CrackerCat/xhs-doc-V9.57.0](https://github.com/CrackerCat/xhs-doc-V9.57.0)
   > XHS Android 9.57.0 纯 Python 全栈协议算法实现、配套文档与可视化控制台
@@ -43,10 +46,20 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [jevinskie](https://github.com/jevinskie)
 - 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [zacharesmer/pirda](https://github.com/zacharesmer/pirda)
   > An implementation of IrDA SIR on the Raspberry Pi Pico 
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [JingMatrix/pixel-ksu-root](https://github.com/JingMatrix/pixel-ksu-root)
+  > CVE research and exploits to help gaining roots for Pixel devices
+- 🌟 👤 [jevinskie](https://github.com/jevinskie) Starred [partlyhuman/wqv-blink](https://github.com/partlyhuman/wqv-blink)
+  > An easy-to-use, self-contained device that retrieves photos from the Casio WQV-1, WQV-2, WQV-3, and ...
 
 ### [joydo](https://github.com/joydo)
 - 🌟 👤 [joydo](https://github.com/joydo) Starred [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony)
   > HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [zfi2/segfuck](https://github.com/zfi2/segfuck)
+  > decompilers hate this one simple trick
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [daaximus/writebetter](https://github.com/daaximus/writebetter)
+  > a setup to make reading clanker output not induce aneurysm.
 
 ### [ostrowr](https://github.com/ostrowr)
 - 🌟 👤 [ostrowr](https://github.com/ostrowr) Starred [constantterm/gln](https://github.com/constantterm/gln)
@@ -57,7 +70,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-31 16:07:08 UTC*
+*Last updated at 2026-12-31 22:31:05 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
