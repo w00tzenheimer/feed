@@ -25,6 +25,20 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [yzddmr6/TurnipMetal](https://github.com/yzddmr6/TurnipMetal) to [CrackerCat/TurnipMetal](https://github.com/CrackerCat/TurnipMetal)
   > Apple's Metal, native on Qualcomm Adreno GPUs: user-space driver, shader compiler and the scheduling...
 
+### [IuvenisSapiens](https://github.com/IuvenisSapiens)
+- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [dengxibo/sumatrapdf-plus](https://github.com/dengxibo/sumatrapdf-plus)
+  > SumatraPDF fork: Chinese EPUB/MOBI, smart PDF dark mode, OCR, TTS, offline dictionary.
+- 🍴 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Forked [dengxibo/sumatrapdf-plus](https://github.com/dengxibo/sumatrapdf-plus) to [IuvenisSapiens/sumatrapdf-plus](https://github.com/IuvenisSapiens/sumatrapdf-plus)
+  > SumatraPDF fork: Chinese EPUB/MOBI, smart PDF dark mode, OCR, TTS, offline dictionary.
+- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [yakoye/Shazao-markdown](https://github.com/yakoye/Shazao-markdown)
+  > Windows 原生轻量级 Markdown 阅读与编辑器（C++20 / Direct2D，单 EXE、无 Electron）｜Fast, native Windows Markdown reade...
+- 🍴 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Forked [yakoye/Shazao-markdown](https://github.com/yakoye/Shazao-markdown) to [IuvenisSapiens/Shazao-markdown](https://github.com/IuvenisSapiens/Shazao-markdown)
+  > Windows 原生轻量级 Markdown 阅读与编辑器（C++20 / Direct2D，单 EXE、无 Electron）｜Fast, native Windows Markdown reade...
+- 🌟 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Starred [Autsunset/Quireloft](https://github.com/Autsunset/Quireloft)
+  > Quireloft · 页间，本地多格式文档阅读与编辑器
+- 🍴 👤 [IuvenisSapiens](https://github.com/IuvenisSapiens) Forked [Autsunset/Quireloft](https://github.com/Autsunset/Quireloft) to [IuvenisSapiens/Quireloft](https://github.com/IuvenisSapiens/Quireloft)
+  > Quireloft · 页间，本地多格式文档阅读与编辑器
+
 ### [niieani](https://github.com/niieani)
 - 🌟 👤 [niieani](https://github.com/niieani) Starred [anomalyco/blood-sound](https://github.com/anomalyco/blood-sound)
   > A code-first sound studio written in Blood
@@ -44,7 +58,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2027-01-01 12:21:10 UTC*
+*Last updated at 2027-01-01 20:43:11 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
